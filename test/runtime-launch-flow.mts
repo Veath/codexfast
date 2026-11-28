@@ -12,6 +12,7 @@ import {
   runScript as runScriptHelper,
   setupStubs as setupStubsHelper,
 } from "./helpers/script-harness.mts";
+import { runBundleAdaptationSuite } from "./suites/bundle-adaptation-suite.mts";
 import { runGeneratedCliSuite } from "./suites/generated-cli-suite.mts";
 import { runRuntimePatchSuite } from "./suites/runtime-patch-suite.mts";
 
@@ -101,6 +102,7 @@ function assertOutputOrder(
 function main(): void {
   runGeneratedCliSuite(rootDir);
   runRuntimePatchSuite();
+  runBundleAdaptationSuite(rootDir);
   setupStubs();
 
   const helpOutput = join(tmpDir, "help-output.txt");
