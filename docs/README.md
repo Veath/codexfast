@@ -19,7 +19,7 @@ Use these docs for decisions, troubleshooting, and bundle adaptations that futur
 - [`real-app-validation.md`](./real-app-validation.md)
   - Manual smoke-test checklist for real installed `Codex.app` validation.
 - [`version-adaptation-playbook.md`](./version-adaptation-playbook.md)
-  - Step-by-step flow for adapting `codexfast` to a new Codex build safely.
+  - Step-by-step flow for adapting `codexfast` to a new Codex build safely, including read-only `pnpm adapt:verify` verification. Pair with [`.agents/skills/codexfast-build-adaptation/SKILL.md`](../.agents/skills/codexfast-build-adaptation/SKILL.md) for the local-macOS adaptation skill workflow.
 - [`release-process.md`](./release-process.md)
   - The repo's release checklist for version bumps, changelog updates, verification, commit, and package publish.
 - [`bundle-notes/`](./bundle-notes/)
