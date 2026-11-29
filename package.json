@@ -7,6 +7,7 @@
     "build:check": "tsx scripts/build-codexfast.mts --check",
     "check:version-drift": "tsx scripts/check-supported-version-drift.mts",
     "inspect:bundle-targets": "tsx scripts/inspect-bundle-targets.mts",
+    "adapt:verify": "tsx scripts/inspect-bundle-targets.mts --verify",
     "test": "pnpm build:check && pnpm check:version-drift && bash test/re-sign-flow.sh",
     "typecheck": "tsc --noEmit",
     "prepack": "pnpm build:check"
